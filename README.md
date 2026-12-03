@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#123](https://github.com/effuselabs/lumina/issues/123) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-2. 🎉 Merged PR [#196](https://github.com/effuselabs/lumina/pull/196) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-3. 🎉 Merged PR [#203](https://github.com/effuselabs/lumina/pull/203) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-4. 🔒 Closed issue [#194](https://github.com/effuselabs/lumina/issues/194) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-5. 🎉 Merged PR [#201](https://github.com/effuselabs/lumina/pull/201) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-6. 🔒 Closed issue [#68](https://github.com/effuselabs/lumina/issues/68) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-7. 🔒 Closed issue [#66](https://github.com/effuselabs/lumina/issues/66) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-8. 🎉 Merged PR [#202](https://github.com/effuselabs/lumina/pull/202) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-9. 🗣 Commented on [#201](https://github.com/effuselabs/lumina/pull/201#issuecomment-7297052505) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-10. ℹ️ Assigned PR [#203](https://github.com/effuselabs/lumina/pull/203) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+1. ℹ️ Labeled issue [#39](https://github.com/jshields-ca/deadlinedread/issues/39) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+2. ℹ️ Labeled issue [#39](https://github.com/jshields-ca/deadlinedread/issues/39) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+3. ℹ️ Labeled issue [#39](https://github.com/jshields-ca/deadlinedread/issues/39) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+4. ℹ️ Labeled issue [#37](https://github.com/jshields-ca/deadlinedread/issues/37) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+5. ℹ️ Labeled issue [#37](https://github.com/jshields-ca/deadlinedread/issues/37) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+6. ℹ️ Labeled issue [#38](https://github.com/jshields-ca/deadlinedread/issues/38) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+7. ℹ️ Labeled issue [#38](https://github.com/jshields-ca/deadlinedread/issues/38) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+8. ℹ️ Labeled issue [#36](https://github.com/jshields-ca/deadlinedread/issues/36) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+9. ℹ️ Labeled issue [#36](https://github.com/jshields-ca/deadlinedread/issues/36) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+10. ℹ️ Labeled issue [#35](https://github.com/jshields-ca/deadlinedread/issues/35) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
