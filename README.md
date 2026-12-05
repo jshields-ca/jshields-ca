@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#83](https://github.com/jshields-ca/effuselabs/pull/83) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
-2. 💪 Opened PR [#83](https://github.com/jshields-ca/effuselabs/pull/83) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
-3. 🔒 Closed issue [#218](https://github.com/effuselabs/lumina/issues/218) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-4. 🎉 Merged PR [#220](https://github.com/effuselabs/lumina/pull/220) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-5. 🗣 Commented on [#82](https://github.com/jshields-ca/effuselabs/pull/82#issuecomment-7398778540) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
-6. ℹ️ Labeled PR [#220](https://github.com/effuselabs/lumina/pull/220) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-7. ℹ️ Assigned PR [#220](https://github.com/effuselabs/lumina/pull/220) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-8. 💪 Opened PR [#220](https://github.com/effuselabs/lumina/pull/220) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-9. 🔒 Closed issue [#94](https://github.com/effuselabs/lumina/issues/94) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-10. 🔒 Closed issue [#158](https://github.com/effuselabs/lumina/issues/158) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+1. ℹ️ Labeled issue [#520](https://github.com/jshields-ca/LatestArr/issues/520) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+2. ❗ Opened issue [#520](https://github.com/jshields-ca/LatestArr/issues/520) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+3. 🎉 Merged PR [#519](https://github.com/jshields-ca/LatestArr/pull/519) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+4. 🔒 Closed issue [#518](https://github.com/jshields-ca/LatestArr/issues/518) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+5. 🔒 Closed issue [#495](https://github.com/jshields-ca/LatestArr/issues/495) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+6. 🎉 Merged PR [#516](https://github.com/jshields-ca/LatestArr/pull/516) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+7. ℹ️ Assigned PR [#519](https://github.com/jshields-ca/LatestArr/pull/519) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+8. 💪 Opened PR [#519](https://github.com/jshields-ca/LatestArr/pull/519) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+9. 🗣 Commented on [#518](https://github.com/jshields-ca/LatestArr/issues/518#issuecomment-7424777888) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+10. 🗣 Commented on [#510](https://github.com/jshields-ca/LatestArr/issues/510#issuecomment-7420548763) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
