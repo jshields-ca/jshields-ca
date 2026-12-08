@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#526](https://github.com/jshields-ca/LatestArr/issues/526#issuecomment-7463270403) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-2. ℹ️ Labeled issue [#526](https://github.com/jshields-ca/LatestArr/issues/526) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-3. 🎉 Merged PR [#524](https://github.com/jshields-ca/LatestArr/pull/524) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-4. ℹ️ Assigned PR [#524](https://github.com/jshields-ca/LatestArr/pull/524) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-5. 💪 Opened PR [#524](https://github.com/jshields-ca/LatestArr/pull/524) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-6. 🗣 Commented on [#520](https://github.com/jshields-ca/LatestArr/issues/520#issuecomment-7440799191) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-7. ℹ️ Labeled issue [#520](https://github.com/jshields-ca/LatestArr/issues/520) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-8. ❗ Opened issue [#520](https://github.com/jshields-ca/LatestArr/issues/520) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-9. 🎉 Merged PR [#519](https://github.com/jshields-ca/LatestArr/pull/519) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-10. 🔒 Closed issue [#518](https://github.com/jshields-ca/LatestArr/issues/518) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+1. 🗣 Commented on [#526](https://github.com/jshields-ca/LatestArr/issues/526#issuecomment-7503343095) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+2. 🗣 Commented on [#526](https://github.com/jshields-ca/LatestArr/issues/526#issuecomment-7463270403) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+3. ℹ️ Labeled issue [#526](https://github.com/jshields-ca/LatestArr/issues/526) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+4. 🎉 Merged PR [#524](https://github.com/jshields-ca/LatestArr/pull/524) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+5. ℹ️ Assigned PR [#524](https://github.com/jshields-ca/LatestArr/pull/524) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+6. 💪 Opened PR [#524](https://github.com/jshields-ca/LatestArr/pull/524) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+7. 🗣 Commented on [#520](https://github.com/jshields-ca/LatestArr/issues/520#issuecomment-7440799191) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+8. ℹ️ Labeled issue [#520](https://github.com/jshields-ca/LatestArr/issues/520) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+9. ❗ Opened issue [#520](https://github.com/jshields-ca/LatestArr/issues/520) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+10. 🎉 Merged PR [#519](https://github.com/jshields-ca/LatestArr/pull/519) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
