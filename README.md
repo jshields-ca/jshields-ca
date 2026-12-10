@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#237](https://github.com/effuselabs/lumina/pull/237) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-2. 🔒 Closed issue [#164](https://github.com/effuselabs/lumina/issues/164) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-3. 🔒 Closed issue [#105](https://github.com/effuselabs/lumina/issues/105) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-4. ℹ️ Assigned PR [#237](https://github.com/effuselabs/lumina/pull/237) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-5. ℹ️ Labeled PR [#237](https://github.com/effuselabs/lumina/pull/237) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-6. 💪 Opened PR [#237](https://github.com/effuselabs/lumina/pull/237) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-7. 🎉 Merged PR [#236](https://github.com/effuselabs/lumina/pull/236) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-8. ℹ️ Assigned PR [#236](https://github.com/effuselabs/lumina/pull/236) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-9. ℹ️ Labeled PR [#236](https://github.com/effuselabs/lumina/pull/236) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-10. 💪 Opened PR [#236](https://github.com/effuselabs/lumina/pull/236) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+1. 💪 Opened PR [#89](https://github.com/jshields-ca/deadlinedread/pull/89) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+2. 🔒 Closed issue [#82](https://github.com/jshields-ca/deadlinedread/issues/82) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+3. 🎉 Merged PR [#88](https://github.com/jshields-ca/deadlinedread/pull/88) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+4. 💪 Opened PR [#88](https://github.com/jshields-ca/deadlinedread/pull/88) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+5. 🎉 Merged PR [#87](https://github.com/jshields-ca/deadlinedread/pull/87) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+6. 💪 Opened PR [#87](https://github.com/jshields-ca/deadlinedread/pull/87) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+7. 🎉 Merged PR [#86](https://github.com/jshields-ca/deadlinedread/pull/86) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+8. 🔒 Closed issue [#80](https://github.com/jshields-ca/deadlinedread/issues/80) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+9. 💪 Opened PR [#86](https://github.com/jshields-ca/deadlinedread/pull/86) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+10. 🎉 Merged PR [#85](https://github.com/jshields-ca/deadlinedread/pull/85) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
