@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#89](https://github.com/jshields-ca/deadlinedread/pull/89) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-2. 🔒 Closed issue [#82](https://github.com/jshields-ca/deadlinedread/issues/82) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-3. 🎉 Merged PR [#88](https://github.com/jshields-ca/deadlinedread/pull/88) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-4. 💪 Opened PR [#88](https://github.com/jshields-ca/deadlinedread/pull/88) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-5. 🎉 Merged PR [#87](https://github.com/jshields-ca/deadlinedread/pull/87) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-6. 💪 Opened PR [#87](https://github.com/jshields-ca/deadlinedread/pull/87) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-7. 🎉 Merged PR [#86](https://github.com/jshields-ca/deadlinedread/pull/86) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-8. 🔒 Closed issue [#80](https://github.com/jshields-ca/deadlinedread/issues/80) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-9. 💪 Opened PR [#86](https://github.com/jshields-ca/deadlinedread/pull/86) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-10. 🎉 Merged PR [#85](https://github.com/jshields-ca/deadlinedread/pull/85) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+1. 🎉 Merged PR [#533](https://github.com/jshields-ca/LatestArr/pull/533) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+2. ℹ️ Labeled issue [#534](https://github.com/jshields-ca/LatestArr/issues/534) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+3. ❗ Opened issue [#534](https://github.com/jshields-ca/LatestArr/issues/534) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+4. ℹ️ Assigned PR [#533](https://github.com/jshields-ca/LatestArr/pull/533) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+5. 💪 Opened PR [#533](https://github.com/jshields-ca/LatestArr/pull/533) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+6. 💪 Opened PR [#91](https://github.com/jshields-ca/deadlinedread/pull/91) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+7. 🎉 Merged PR [#90](https://github.com/jshields-ca/deadlinedread/pull/90) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+8. 💪 Opened PR [#90](https://github.com/jshields-ca/deadlinedread/pull/90) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+9. 🗣 Commented on [#83](https://github.com/jshields-ca/deadlinedread/issues/83#issuecomment-7599749134) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+10. 🗣 Commented on [#73](https://github.com/jshields-ca/deadlinedread/issues/73#issuecomment-7599723890) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
