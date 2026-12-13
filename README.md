@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#534](https://github.com/jshields-ca/LatestArr/issues/534) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-2. 🎉 Merged PR [#538](https://github.com/jshields-ca/LatestArr/pull/538) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-3. ℹ️ Assigned PR [#538](https://github.com/jshields-ca/LatestArr/pull/538) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-4. ℹ️ Labeled PR [#538](https://github.com/jshields-ca/LatestArr/pull/538) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-5. 💪 Opened PR [#538](https://github.com/jshields-ca/LatestArr/pull/538) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-6. 🎉 Merged PR [#536](https://github.com/jshields-ca/LatestArr/pull/536) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-7. 🔒 Closed issue [#535](https://github.com/jshields-ca/LatestArr/issues/535) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-8. ℹ️ Assigned issue [#537](https://github.com/jshields-ca/LatestArr/issues/537) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-9. ℹ️ Labeled issue [#537](https://github.com/jshields-ca/LatestArr/issues/537) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-10. ❗ Opened issue [#537](https://github.com/jshields-ca/LatestArr/issues/537) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+1. ℹ️ Assigned PR [#240](https://github.com/effuselabs/lumina/pull/240) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+2. ℹ️ Labeled PR [#240](https://github.com/effuselabs/lumina/pull/240) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+3. 💪 Opened PR [#240](https://github.com/effuselabs/lumina/pull/240) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+4. 🎉 Merged PR [#239](https://github.com/effuselabs/lumina/pull/239) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+5. 🔒 Closed issue [#238](https://github.com/effuselabs/lumina/issues/238) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+6. ℹ️ Assigned issue [#540](https://github.com/jshields-ca/LatestArr/issues/540) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+7. ℹ️ Labeled issue [#540](https://github.com/jshields-ca/LatestArr/issues/540) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+8. ℹ️ Unlabeled issue [#540](https://github.com/jshields-ca/LatestArr/issues/540) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
+9. ℹ️ Labeled PR [#239](https://github.com/effuselabs/lumina/pull/239) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+10. ℹ️ Assigned PR [#239](https://github.com/effuselabs/lumina/pull/239) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
