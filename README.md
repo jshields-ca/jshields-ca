@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-2. ℹ️ Assigned PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-3. 💪 Opened PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-4. ℹ️ Assigned PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-5. 💪 Opened PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-6. 🎉 Merged PR [#86](https://github.com/jshields-ca/effuselabs/pull/86) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
-7. 🎉 Merged PR [#19](https://github.com/effuselabs/LocalSwim/pull/19) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-8. 🎉 Merged PR [#17](https://github.com/effuselabs/LocalSwim/pull/17) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-9. ℹ️ Assigned PR [#86](https://github.com/jshields-ca/effuselabs/pull/86) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
-10. 💪 Opened PR [#86](https://github.com/jshields-ca/effuselabs/pull/86) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
+1. 🔒 Closed issue [#18](https://github.com/effuselabs/LocalSwim/issues/18) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+2. 🎉 Merged PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+3. 🎉 Merged PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+4. ℹ️ Assigned PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+5. 💪 Opened PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+6. ℹ️ Assigned PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+7. 💪 Opened PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+8. 🎉 Merged PR [#86](https://github.com/jshields-ca/effuselabs/pull/86) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
+9. 🎉 Merged PR [#19](https://github.com/effuselabs/LocalSwim/pull/19) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+10. 🎉 Merged PR [#17](https://github.com/effuselabs/LocalSwim/pull/17) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
