@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#18](https://github.com/effuselabs/LocalSwim/issues/18) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-2. 🎉 Merged PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-3. 🎉 Merged PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-4. ℹ️ Assigned PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-5. 💪 Opened PR [#21](https://github.com/effuselabs/LocalSwim/pull/21) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-6. ℹ️ Assigned PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-7. 💪 Opened PR [#20](https://github.com/effuselabs/LocalSwim/pull/20) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-8. 🎉 Merged PR [#86](https://github.com/jshields-ca/effuselabs/pull/86) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
-9. 🎉 Merged PR [#19](https://github.com/effuselabs/LocalSwim/pull/19) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-10. 🎉 Merged PR [#17](https://github.com/effuselabs/LocalSwim/pull/17) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+1. 🎉 Merged PR [#242](https://github.com/effuselabs/lumina/pull/242) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+2. 🔒 Closed issue [#246](https://github.com/effuselabs/lumina/issues/246) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+3. 🔒 Closed issue [#241](https://github.com/effuselabs/lumina/issues/241) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+4. ℹ️ Labeled issue [#246](https://github.com/effuselabs/lumina/issues/246) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+5. ❗ Opened issue [#246](https://github.com/effuselabs/lumina/issues/246) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+6. 🗣 Commented on [#244](https://github.com/effuselabs/lumina/pull/244#issuecomment-8104233713) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+7. ℹ️ Labeled issue [#245](https://github.com/effuselabs/lumina/issues/245) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+8. ❗ Opened issue [#245](https://github.com/effuselabs/lumina/issues/245) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+9. ℹ️ Assigned PR [#244](https://github.com/effuselabs/lumina/pull/244) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
+10. 💪 Opened PR [#244](https://github.com/effuselabs/lumina/pull/244) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
