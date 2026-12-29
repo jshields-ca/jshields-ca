@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-2. ❗ Opened issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-3. ℹ️ Labeled issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-4. ❗ Opened issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
-5. ℹ️ Labeled issue [#58](https://github.com/effuselabs/LocalSwim/issues/58) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-6. ℹ️ Labeled issue [#59](https://github.com/effuselabs/LocalSwim/issues/59) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-7. ❗ Opened issue [#58](https://github.com/effuselabs/LocalSwim/issues/58) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-8. ❗ Opened issue [#59](https://github.com/effuselabs/LocalSwim/issues/59) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-9. ℹ️ Labeled issue [#57](https://github.com/effuselabs/LocalSwim/issues/57) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-10. ❗ Opened issue [#57](https://github.com/effuselabs/LocalSwim/issues/57) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+1. 🎉 Merged PR [#96](https://github.com/jshields-ca/deadlinedread/pull/96) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+2. 🔒 Closed issue [#79](https://github.com/jshields-ca/deadlinedread/issues/79) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+3. 🔒 Closed issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+4. 🔒 Closed issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+5. 💪 Opened PR [#60](https://github.com/effuselabs/LocalSwim/pull/60) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+6. 💪 Opened PR [#96](https://github.com/jshields-ca/deadlinedread/pull/96) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+7. ℹ️ Labeled issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+8. ❗ Opened issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+9. ℹ️ Labeled issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+10. ❗ Opened issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
