@@ -17,16 +17,16 @@ I am a creator and technologist dedicated to building compelling digital experie
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=jshields-ca&show_ring=false&hide_title=true)
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#544](https://github.com/jshields-ca/LatestArr/issues/544#issuecomment-8159650908) in [jshields-ca/LatestArr](https://github.com/jshields-ca/LatestArr)
-2. ℹ️ Assigned issue [#24](https://github.com/effuselabs/LocalSwim/issues/24) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-3. ℹ️ Assigned issue [#23](https://github.com/effuselabs/LocalSwim/issues/23) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
-4. 🔒 Closed issue [#288](https://github.com/effuselabs/lumina/issues/288) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-5. 🎉 Merged PR [#323](https://github.com/effuselabs/lumina/pull/323) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-6. ℹ️ Assigned PR [#323](https://github.com/effuselabs/lumina/pull/323) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-7. 💪 Opened PR [#323](https://github.com/effuselabs/lumina/pull/323) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-8. 🎉 Merged PR [#321](https://github.com/effuselabs/lumina/pull/321) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-9. 🔒 Closed issue [#320](https://github.com/effuselabs/lumina/issues/320) in [effuselabs/lumina](https://github.com/effuselabs/lumina)
-10. 🎉 Merged PR [#88](https://github.com/jshields-ca/effuselabs/pull/88) in [jshields-ca/effuselabs](https://github.com/jshields-ca/effuselabs)
+1. ℹ️ Labeled issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+2. ❗ Opened issue [#95](https://github.com/jshields-ca/deadlinedread/issues/95) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+3. ℹ️ Labeled issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+4. ❗ Opened issue [#94](https://github.com/jshields-ca/deadlinedread/issues/94) in [jshields-ca/deadlinedread](https://github.com/jshields-ca/deadlinedread)
+5. ℹ️ Labeled issue [#58](https://github.com/effuselabs/LocalSwim/issues/58) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+6. ℹ️ Labeled issue [#59](https://github.com/effuselabs/LocalSwim/issues/59) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+7. ❗ Opened issue [#58](https://github.com/effuselabs/LocalSwim/issues/58) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+8. ❗ Opened issue [#59](https://github.com/effuselabs/LocalSwim/issues/59) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+9. ℹ️ Labeled issue [#57](https://github.com/effuselabs/LocalSwim/issues/57) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
+10. ❗ Opened issue [#57](https://github.com/effuselabs/LocalSwim/issues/57) in [effuselabs/LocalSwim](https://github.com/effuselabs/LocalSwim)
 <!--END_SECTION:activity-->
 
 ## Todoist Stats
