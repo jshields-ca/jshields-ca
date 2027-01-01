@@ -31,10 +31,10 @@ I am a creator and technologist dedicated to building compelling digital experie
 
 ## Todoist Stats
 <!-- TODO-IST:START -->
-🏆  **11,229** Karma Points           
+🏆  **11,235** Karma Points           
 🌸  Completed **0** tasks today           
-✅  Completed **1,293** tasks so far           
-🔥  Current streak: **1 day**           
+✅  Completed **1,295** tasks so far           
+🔥  Current streak: **0 days** - Start one today!           
 ⏳  Longest streak is **23** days
 <!-- TODO-IST:END -->
 
